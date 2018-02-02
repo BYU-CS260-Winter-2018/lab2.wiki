@@ -18,7 +18,8 @@ Write code for a basic form:
 
 We will write JavaScript and JQuery inside the `script.js` file. Notice how this file is loaded from `index.html`. To get this code to execute, we wrap it in the ready event.
 
-```$(document).ready(function() {
+```
+$(document).ready(function() {
     // bind on input changes
     // don't use change() or keypress()
     // https://gist.github.com/brandonaaskov/1596867
