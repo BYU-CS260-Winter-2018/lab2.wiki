@@ -2,7 +2,8 @@
 
 Write code for a basic form:
 
-```<form>
+```
+<form>
   <label>Enter a Utah city</label>
   <input id="weatherInput" type="text"></input><br/>
   <div id="hint">
