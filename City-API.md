@@ -25,7 +25,8 @@ We will write JavaScript and JQuery inside the `script.js` file. Notice how this
 	var input = $('#weatherInput').val();
         console.log(input);
     });
-});```
+});
+```
 
 Notice how we use JQuery to find the `#weatherInput` element on the page, then bind the `input` function to this element. You can also attach an event listener for a keypress event, but binding input is [considered better practice](https://gist.github.com/brandonaaskov/1596867). Inside of the function we bind, we get the value of the input field and then print it to the console. Make sure this is working.
 
