@@ -77,6 +77,6 @@ To format the results, you simply need to understand the JSON data that is retur
 		$("#weatherResults").html(results);
 ```
 
-We first list the name of the city. Then we loop through the current weather and add an image for each of the icons used to display the current weather. We add the current temperature. We finally loop through the current weather again and add the text description of the weather.
+We first list the name of the city. Then we loop through the current weather and add an [image for each of the icons used to display the current weather](https://openweathermap.org/weather-conditions). We add the current temperature. We finally loop through the current weather again and add the text description of the weather.
 
 The last thing we do is use JQuery to set the `#weatherResults` div to contain this list. 
