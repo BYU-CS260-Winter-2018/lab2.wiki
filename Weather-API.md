@@ -8,8 +8,6 @@ Write code for a basic form:
   <input id="weatherInput" type="text"></input><br/>
   <input id="weatherSubmit" type="submit" value="Submit"></input>
 </form>
-<div id="hint">
-</div>
 ```
 
 ## JavaScript
