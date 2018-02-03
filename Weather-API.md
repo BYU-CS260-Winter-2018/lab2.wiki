@@ -1,3 +1,17 @@
+## Create a form
+
+Write code for a basic form:
+
+```
+<form>
+  <label>Enter a U.S. city</label>
+  <input id="weatherInput" type="text"></input><br/>
+  <input id="weatherSubmit" type="submit" value="Submit"></input>
+</form>
+<div id="hint">
+</div>
+```
+
 ## JavaScript
 
 We will write JavaScript and JQuery inside the `script.js` file. Notice how this file is loaded from index.html. To get our code to execute after the page loads, we wrap it in the ready event.
