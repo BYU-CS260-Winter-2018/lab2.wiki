@@ -16,7 +16,7 @@ We will write JavaScript and JQuery inside the `script.js` file. Notice how this
 
 ```
 $(document).ready(function() {
-}
+});
 ```
 
 ## Write a submit handler
